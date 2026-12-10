@@ -1,0 +1,12 @@
+{
+  "slug": "elk-grove-audit",
+  "nodeId": "elk-grove-audit",
+  "title": "Elk Grove spending audit",
+  "shortLabel": "Elk Grove audit",
+  "question": "Where does Elk Grove's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-elk-grove-audit",
+  "benchmarkToolsSha": null
+}
